@@ -290,6 +290,8 @@ Foundational and recent academic work on Arabic AI and NLP.
 - **[ACL Anthology - ArabicNLP 2025](https://aclanthology.org/2025.arabicnlp-main.0.pdf)** — Proceedings of The Third Arabic NLP Conference.
 
 ---
+- **[HumanPen](https://humanpen.net)** — Multilingual AI-text humanizer supporting Arabic among 35 languages; preserves meaning while rewriting drafts; native PPTX humanize; open skill [humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill).
+
 
 ## 🎓 Courses & Tutorials
 
