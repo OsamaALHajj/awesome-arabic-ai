@@ -258,6 +258,8 @@ Production-ready libraries for Arabic text processing and NLP.
 - **[Arabic-Stopwords](https://github.com/mohataher/arabic-stop-words)** — Comprehensive Arabic stopwords list.
 - **[arabic-reshaper](https://github.com/mpcabd/python-arabic-reshaper)** — Reshape Arabic text for correct display.
 - **[python-bidi](https://github.com/MeirKriheli/python-bidi)** — Bidirectional text handling for Arabic.
+- **[shamy-arabic-nlp](https://github.com/omarelshamy25x/shamy-arabic-nlp)** — Arabic text normalization, Arabizi (Latin chat Arabic) to Arabic script, and a small dialect-classification baseline. Pure Python, no dependencies.
+- **[shamy-hijri](https://github.com/omarelshamy25x/shamy-hijri)** — Umm al-Qura Hijri to Gregorian conversion and back for 1343-1500 AH, with Arabic and English month and weekday names. Pure Python, no dependencies.
 
 ---
 ## 📚 Research Papers & Surveys
