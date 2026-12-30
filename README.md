@@ -372,6 +372,7 @@ Connect with the Arabic AI community.
 
 Stay updated on Arabic AI developments.
 
+- **[AI Guide](https://theaiexpertlab.com)** — Arabic guide to practical AI: hands-on tool tests, four learning paths and free interactive tools.
 - **[SILMA AI Blog](https://huggingface.co/blog/silma-ai)** — Regular posts on Arabic LLMs, benchmarks, and best practices.
 - **[Middle East AI News](https://www.middleeastainews.com/)** — News and analysis on AI in the MENA region.
 - **[Africa AI News](https://www.africaainews.com/)** — AI developments across Africa, including Arabic-speaking countries.
